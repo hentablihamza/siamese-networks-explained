@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Siamese Networks, Explained"
+message: "If you use these materials, please cite them using the metadata below."
+type: software
+authors:
+  - family-names: Hentabli
+    given-names: Hamza
+    orcid: "https://orcid.org/0000-0002-9530-2815"
+repository-code: "https://github.com/hentablihamza/siamese-networks-explained"
+url: "https://github.com/hentablihamza/siamese-networks-explained"
+abstract: >
+  A short, figure-rich walkthrough of Siamese networks for similarity
+  learning: twin shared-weight encoders, pair and triplet data preparation,
+  contrastive and triplet losses, a tiny PyTorch training loop, and a small
+  chemistry example with RDKit fingerprints.
+keywords:
+  - siamese network
+  - similarity learning
+  - contrastive loss
+  - triplet loss
+  - metric learning
+  - pytorch
+  - cheminformatics
+  - rdkit
+  - tutorial
+date-released: "2026-11-29"
